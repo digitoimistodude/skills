@@ -1,3 +1,8 @@
+### 1.0.1: 2026-12-09
+
+* Remove the public document rule from dude-pdf, Ref: DEV-3358
+* Add a centred header and badges to README, Ref: DEV-3358
+
 ### 1.0.0: 2026-12-09
 
 * Add dude-pdf, dude-writing and dude-commits skills, Ref: DEV-3358
