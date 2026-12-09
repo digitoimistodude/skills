@@ -1,9 +1,3 @@
-<p>
-  <a href="https://www.dude.fi">
-    <img alt="Dude" src="https://docgen.dude.fi/brand/logo-dude.svg" width="120">
-  </a>
-</p>
-
 # Skills for Dude
 
 The agent skills we use at [Digitoimisto Dude](https://www.dude.fi) every day, straight from our own setup.
