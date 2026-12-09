@@ -28,7 +28,7 @@ We work in Claude Code in the terminal. These skills carry the things every sess
 
 Paste this into a Claude Code session:
 
-```
+```text
 We at Dude use the agent skills in https://github.com/digitoimistodude/skills.
 Install them for me as a Claude Code plugin.
 
@@ -83,32 +83,36 @@ and tell me if I need to restart Claude Code for them to load.
 
 A plugin updates itself. [skills.sh](https://skills.sh) copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.
 
-<details>
-<summary><strong>Claude Code</strong></summary>
+### Claude Code
 
 ```bash
 claude plugin marketplace add digitoimistodude/skills
 claude plugin install dude-skills@dude
 ```
 
-Run `claude plugin marketplace update dude` to update.
+To update:
 
-</details>
+```bash
+claude plugin marketplace update dude
+```
 
-<details>
-<summary><strong>Any other agent, or editable files</strong> (manual updates)</summary>
+### Any other agent, or editable files
 
 ```bash
 npx skills@latest add digitoimistodude/skills -a <agent>  # cursor, codex, opencode, windsurf; omit -a to choose
 ```
 
-To update, run `npx skills@latest update`.
+To update:
 
-</details>
-
-Then ask for something:
-
+```bash
+npx skills@latest update
 ```
+
+### Usage
+
+Ask for something:
+
+```text
 Create a Dude-branded PDF for our customer explaining
 what kinds of photos to upload to the WordPress media library,
 including sizes, formats, file names, and alt text.
