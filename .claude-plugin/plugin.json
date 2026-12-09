@@ -1,0 +1,18 @@
+{
+  "name": "dude-skills",
+  "version": "1.0.0",
+  "description": "Dude's agent skills: Dude-branded PDFs, writing rules in English and Finnish, and commit conventions.",
+  "author": {
+    "name": "Digitoimisto Dude Oy",
+    "url": "https://www.dude.fi"
+  },
+  "homepage": "https://github.com/digitoimistodude/skills",
+  "repository": "https://github.com/digitoimistodude/skills",
+  "license": "MIT",
+  "keywords": ["pdf", "brand", "writing", "finnish", "commits"],
+  "skills": [
+    "./skills/documents/dude-pdf",
+    "./skills/writing/dude-writing",
+    "./skills/engineering/dude-commits"
+  ]
+}
