@@ -29,7 +29,14 @@ We work in Claude Code in the terminal. These skills carry the things every sess
 Paste this into a Claude Code session:
 
 ```
-We at Dude use the agent skills in https://github.com/digitoimistodude/skills. Install them for me as a Claude Code plugin. Run `claude plugin marketplace add digitoimistodude/skills`, then `claude plugin install dude-skills@dude`. If the dude marketplace is already added, run `claude plugin marketplace update dude` instead. When it is done, confirm that dude-pdf, dude-writing and dude-commits are installed, and tell me if I need to restart Claude Code for them to load.
+We at Dude use the agent skills in https://github.com/digitoimistodude/skills.
+Install them for me as a Claude Code plugin.
+
+Run `claude plugin marketplace add digitoimistodude/skills`,
+then `claude plugin install dude-skills@dude`.
+If the dude marketplace is already added, run `claude plugin marketplace update dude` instead.
+When it is done, confirm that dude-pdf, dude-writing and dude-commits are installed,
+and tell me if I need to restart Claude Code for them to load.
 ```
 
 ## Skills
