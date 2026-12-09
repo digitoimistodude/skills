@@ -111,5 +111,3 @@ Then ask for something:
 ```
 Make a Dude PDF for our customer on what kind of photos to upload to the WordPress media library: sizes, formats, file names and alt texts.
 ```
-
-The skills load on their own when the task fits. Nothing to configure.
