@@ -109,5 +109,7 @@ To update, run `npx skills@latest update`.
 Then ask for something:
 
 ```
-Make a Dude PDF for our customer on what kind of photos to upload to the WordPress media library: sizes, formats, file names and alt texts.
+Create a Dude-branded PDF for our customer explaining
+what kinds of photos to upload to the WordPress media library,
+including sizes, formats, file names, and alt text.
 ```
