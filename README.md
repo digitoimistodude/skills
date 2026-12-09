@@ -2,7 +2,7 @@
 <div align="center" style="text-align: center;justify-content:center;">
 <h1 align="center" style="text-align: center;justify-content:center;">
 
-Skills for Dude
+Skills for AI agents used by Dude
 
 <img style="justify-content:center;text-align: center;width:  68px; height: auto;" width="793" height="411" alt="Claude Code" src="https://github.com/user-attachments/assets/abed1a04-d69b-4ab4-a490-d606064df72d" />
 <img style="justify-content:center;text-align: center;width: 130px; height: auto;" width="190" alt="Dude" src="assets/dude-logo.svg" />
