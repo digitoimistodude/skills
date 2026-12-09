@@ -55,9 +55,6 @@ prints it to PDF with headless Chrome.
 
 ## Rules
 
-- The kit carries the look only. Never add prices, client names, client logos
-  or staff photos to a document unless the user supplied them for that
-  document.
 - Never invent a fact, a number, a name or a quote.
 - Finnish documents follow the Finnish rules in `BRAND.md` and the
   `dude-writing` skill.
