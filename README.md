@@ -22,7 +22,7 @@ We work in Claude Code in the terminal. These skills carry the things every sess
 <hr>
 
 > [!IMPORTANT]
-> The skills are under the MIT licence. The brand kit that `dude-pdf` downloads belongs to Digitoimisto Dude Oy and is for Dude's own documents only. In a fork, point `dude-pdf` at your own brand kit or remove the skill.
+> These skills are for Dude staff. The repository is public so anyone can see how we work, but the skills are written for Dude's own setup, and `dude-pdf` makes documents in Dude's brand.
 
 ## Skills
 
