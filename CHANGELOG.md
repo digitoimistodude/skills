@@ -1,3 +1,7 @@
+### 1.0.2: 2026-12-14
+
+* Trigger dude-pdf on any PDF, guide or artifact, Ref: DEV-3358
+
 ### 1.0.1: 2026-12-09
 
 * Remove the public document rule from dude-pdf, Ref: DEV-3358

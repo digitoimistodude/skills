@@ -1,6 +1,6 @@
 ---
 name: dude-pdf
-description: Make a PDF in Dude's brand (Digitoimisto Dude Oy) - a guide, memo, brochure, report or summary as A4 landscape pages with the aurora cover, Inter and the Dude palette. Use when the user asks for a Dude-branded PDF or document, or for "a PDF like docgen makes". Needs no docgen account and no MCP server.
+description: Make PDFs, documents and artifacts in Dude's brand (Digitoimisto Dude Oy) - guides, instructions, memos, handouts, one-pagers, brochures, reports and summaries - with the aurora cover, Inter and the Dude palette. Use whenever the user asks for any PDF, document, guide, instructions or artifact, or when an agent is about to create one, even if Dude is not mentioned, so nothing ships in the default Claude look. Needs no docgen account and no MCP server.
 ---
 
 # Dude PDF
@@ -52,6 +52,10 @@ prints it to PDF with headless Chrome.
    are missing is too full: split it into two pages. Never shrink the font.
 
 6. **Open the PDF** for the user (`open` on macOS, `xdg-open` on Linux).
+
+## Artifacts and other formats
+
+The same kit styles anything visual. For an HTML artifact or page, link or inline `dude-brand.css`, build it from the `template.html` components and skip the PDF render. Never fall back to a default look: no system fonts, no stock blue, no rounded cards.
 
 ## Rules
 
