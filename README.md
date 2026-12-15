@@ -98,7 +98,7 @@ The problems with `Co-Authored-By` trailers for AI tools:
 2. **The credit is wrong.** One commit mixes human edits, generated tests, small helpers and a suggested message. A co-author line says nothing about who did how much.
 3. **Tools add it without asking.** Editors and agents insert the line by default, sometimes when the AI barely touched the change, and the developer never chose it.
 4. **History gets noisy.** Trailers and generated messages fill the log and push aside the one thing a commit should say: what changed.
-5. **It breaks on small mistakes.** GitHub links a co-author only for an exact `Co-authored-by: Name <email>` line with a matching account email. A typo or a missing blank line leaves plain text.
+5. **It puts a vendor in the log for good.** The trailer names a product, and Claude Code's `Claude-Session` line links a private session nobody else can open. Pushed history keeps both forever, in every fork and mirror.
 
 [`dude-commits`](./skills/engineering/dude-commits/SKILL.md) enforces this: no trailer, even when Claude Code's own instructions ask for one.
 
