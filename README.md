@@ -94,7 +94,7 @@ The Linux kernel came to the same place. In October 2026 Sasha Levin sent [a pat
 
 > I expect people to understand what they are doing. But that understanding has very little to do with what tools they use.
 
-The point is the fact you know your craft, not how you made it. Read more: [Linux kernel drops AI-contribution disclosure rule, as Linus Torvalds says banning the tech would be 'utterly stupid'](https://www.pcgamer.com/software/linux/linux-kernel-drops-ai-contribution-disclosure-rule-as-linus-torvalds-says-banning-the-tech-would-be-utterly-stupid).
+Read more: [Linux kernel drops AI-contribution disclosure rule, as Linus Torvalds says banning the tech would be 'utterly stupid'](https://www.pcgamer.com/software/linux/linux-kernel-drops-ai-contribution-disclosure-rule-as-linus-torvalds-says-banning-the-tech-would-be-utterly-stupid).
 
 The problems with `Co-Authored-By` trailers for AI tools:
 
