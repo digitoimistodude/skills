@@ -86,6 +86,22 @@ and tell me if I need to restart Claude Code for them to load.
 
 **The fix.** [`dude-commits`](./skills/engineering/dude-commits/SKILL.md) gives every repo the same one-line commits, the same changelog format and real semver.
 
+## We use AI, but we are human
+
+We use AI in our work. Every commit still goes out under the name of the person who made it, with no `Co-Authored-By` or `Assisted-by` line. We take responsibility for what we ship, and we want to understand our code. A trailer that credits a tool points the other way.
+
+The Linux kernel came to the same place. In October 2026 Sasha Levin sent [a patch that removes the Assisted-by attribution](https://lore.kernel.org/lkml/20261009083137.3-1-sashal@kernel.org/T/#u) from the kernel's rules for AI coding assistants. Linus Torvalds [explained his view on LKML](https://lore.kernel.org/lkml/CAHk-=whTs09_ozN+e09GU68N1wPP56MUzDjrg9rnKxQUa0A_4Q@mail.gmail.com/): "I expect people to understand what they are doing. But that understanding has very little to do with what tools they use." [heise](https://www.heise.de/en/news/Linux-may-drop-AI-code-labels-Torvalds-uses-LLMs-too-11490773.html) covers the background.
+
+The problems with `Co-Authored-By` trailers for AI tools:
+
+1. **Ownership gets blurred.** The trailer makes responsibility look shared with a tool or a vendor. The developer and the team still own the bugs, the maintenance and the outage at 3 am.
+2. **The credit is wrong.** One commit mixes human edits, generated tests, small helpers and a suggested message. A co-author line says nothing about who did how much.
+3. **Tools add it without asking.** Editors and agents insert the line by default, sometimes when the AI barely touched the change, and the developer never chose it.
+4. **History gets noisy.** Trailers and generated messages fill the log and push aside the one thing a commit should say: what changed.
+5. **It breaks on small mistakes.** GitHub links a co-author only for an exact `Co-authored-by: Name <email>` line with a matching account email. A typo or a missing blank line leaves plain text.
+
+[`dude-commits`](./skills/engineering/dude-commits/SKILL.md) enforces this: no trailer, even when Claude Code's own instructions ask for one.
+
 ## Installation
 
 A plugin updates itself. [skills.sh](https://skills.sh) copies editable files into your project, and you update them by hand. Pick one per agent, because installing both gives you every skill twice.
