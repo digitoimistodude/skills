@@ -11,7 +11,8 @@ description: Commit message, branch, pull request, changelog and versioning conv
 - Imperative mood, present tense, capital first letter, no full stop. It completes "If applied, this commit will ...".
 - Start with the type of change: Add, Fix, Fix regression in, Remove, Revert, Change.
 - Say what the change does, never "Release 1.8.2" or "Bump version". This holds for the commit that adds the changelog entry of a release too. The version lives in the changelog and the tag.
-- A Linear reference goes on the same line and still fits under 50: `Fix login redirect, Ref: DEV-123`.
+- A Linear reference goes on the same line and still fits under 50: `Fix login redirect, Ref: DEV-123`. With no ticket, find a fitting one or create one before committing.
+- One logical change per commit. Commit each change as it lands, without asking whether to commit.
 - No emoji.
 
 ## No AI attribution
@@ -31,6 +32,8 @@ Pushed history is permanent. It gets mirrored, forked and indexed, and a fork ma
 
 ## Branches
 
+- `main` or `master` is production. Check `git branch --show-current` before editing, and never push to it from another branch.
+- Never leave commits unpushed at the end of a session. Fetch and pull before pushing.
 - A branch for a Linear issue is named after its id in capitals: `DEV-1223`, `UP-863`. Take the id from the issue, not from Linear's `gitBranchName` field, which is lowercase.
 - On macOS a lowercase branch needs 2 renames to fix, because the filesystem ignores case: `git branch -m up-863 tmp && git branch -m tmp UP-863`.
 - A fork that carries Dude's own changes keeps work that could go upstream on a feature branch from `main`, and only Dude-specific changes on the Dude branch. Read the repo's CLAUDE.md for its branch strategy before the first commit.
@@ -54,6 +57,7 @@ Pushed history is permanent. It gets mirrored, forked and indexed, and a fork ma
 * Fix page count check, Closes DEV-120, DEV-121
 ```
 
+- Every change gets a changelog entry in the same commit or the same session.
 - No file title. Newest first. Headings `### x.y.z: YYYY-MM-DD`.
 - `*` bullets, 2 to 10 words, written as a command that starts with the type of change: "Fix x", never "Fixed x" or "x was fixed".
 - One bullet per task, and work on the same thing goes on one line. Never repeat a reference or split one task across bullets.
@@ -65,5 +69,6 @@ Pushed history is permanent. It gets mirrored, forked and indexed, and a fork ma
 
 - Real semver. Patch for a fix or tweak, minor for a new capability, major for a breaking change. When in doubt, patch.
 - Commit and push each change as it is made, without a version bump. When a batch of work is finished, cut one release that covers all of it: one changelog section, one tag. Never a patch per fix, and never leave `main` ahead of the last release once the batch is done.
+- Before choosing a version number, run `git fetch --tags` and check `git ls-remote --tags` so you do not reuse a version someone already released.
 - Bump the version everywhere the repo keeps it in the same commit: `package.json`, `plugin.json`, the plugin header, the README badge.
 - Every version gets a git tag and a GitHub release named for the bare version (`1.4.0`, no `v`), with the changelog section as its body.

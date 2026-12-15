@@ -1,3 +1,7 @@
+### 1.1.2: 2026-12-15
+
+* Add branch, push and tag rules to dude-commits, Ref: DEV-3358
+
 ### 1.1.1: 2026-12-15
 
 * Explain why commits carry no AI trailer, Ref: DEV-3358
