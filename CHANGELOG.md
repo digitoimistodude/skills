@@ -1,3 +1,7 @@
+### 1.1.1: 2026-12-15
+
+* Explain why commits carry no AI trailer, Ref: DEV-3358
+
 ### 1.1.0: 2026-12-15
 
 * Add dude-code skill, extend writing and commit rules, Ref: DEV-3358
