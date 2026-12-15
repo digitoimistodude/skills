@@ -1,3 +1,7 @@
+### 1.1.0: 2026-12-15
+
+* Add dude-code skill, extend writing and commit rules, Ref: DEV-3358
+
 ### 1.0.2: 2026-12-14
 
 * Trigger dude-pdf on any PDF, guide or artifact, Ref: DEV-3358

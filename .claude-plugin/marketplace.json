@@ -9,10 +9,10 @@
     {
       "name": "dude-skills",
       "source": "./",
-      "version": "1.0.2",
-      "description": "Dude-branded PDFs, Dude's writing rules and its commit conventions.",
+      "version": "1.1.0",
+      "description": "Dude-branded PDFs, Dude's writing rules, code craft and commit conventions.",
       "category": "productivity",
-      "keywords": ["pdf", "brand", "writing", "finnish", "commits"]
+      "keywords": ["pdf", "brand", "writing", "finnish", "code", "commits"]
     }
   ]
 }

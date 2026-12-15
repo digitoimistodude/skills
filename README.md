@@ -8,7 +8,7 @@ Skills for AI agents used by Dude
 <img style="justify-content:center;text-align: center;width: 130px; height: auto;" width="190" alt="Dude" src="assets/dude-logo.svg" />
 </h1>
 
-![Version](https://img.shields.io/badge/version-1.0.2-7c5cfc.svg?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![skills.sh](https://img.shields.io/badge/skills.sh-000000?style=for-the-badge) ![License](https://img.shields.io/badge/license-MIT-339933.svg?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.1.0-7c5cfc.svg?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![skills.sh](https://img.shields.io/badge/skills.sh-000000?style=for-the-badge) ![License](https://img.shields.io/badge/license-MIT-339933.svg?style=for-the-badge)
 
 </div>
 </center>
@@ -17,7 +17,7 @@ Skills for AI agents used by Dude
 
 The agent skills we use at [Digitoimisto Dude](https://www.dude.fi) every day, straight from our own setup.
 
-We work in Claude Code in the terminal. These skills carry the things every session at Dude needs to get right: our document brand, the way we write, and the way we commit. They are small, plain Markdown and easy to change. Fork them and make them yours.
+We work in Claude Code in the terminal. These skills carry the things every session at Dude needs to get right: our document brand, the way we write, the way we code and the way we commit. They are small, plain Markdown and easy to change. Fork them and make them yours.
 
 <hr>
 
@@ -35,7 +35,7 @@ Install them for me as a Claude Code plugin.
 Run `claude plugin marketplace add digitoimistodude/skills`,
 then `claude plugin install dude-skills@dude`.
 If the dude marketplace is already added, run `claude plugin marketplace update dude` instead.
-When it is done, confirm that dude-pdf, dude-writing and dude-commits are installed,
+When it is done, confirm that dude-pdf, dude-writing, dude-code and dude-commits are installed,
 and tell me if I need to restart Claude Code for them to load.
 ```
 
@@ -57,7 +57,8 @@ and tell me if I need to restart Claude Code for them to load.
 
 **Model-invoked**
 
-- **[dude-commits](./skills/engineering/dude-commits/SKILL.md)**: One-line commit messages, the CHANGELOG.md format and versioning used across Dude's repositories.
+- **[dude-code](./skills/engineering/dude-code/SKILL.md)**: Verify before claiming, small diffs, short comments, test-first bug fixes, mermaid docs and safe work on servers.
+- **[dude-commits](./skills/engineering/dude-commits/SKILL.md)**: One-line commits with no AI attribution, branch names, PR bodies and review replies, the CHANGELOG.md format and versioning used across Dude's repositories.
 
 ## Why these skills exist
 
@@ -72,6 +73,12 @@ and tell me if I need to restart Claude Code for them to load.
 **The problem.** "Leverage a robust, seamless solution." A client reads one sentence like that and stops trusting the rest.
 
 **The fix.** [`dude-writing`](./skills/writing/dude-writing/SKILL.md) holds the rules we write by, in English and in Finnish: lead with the point, be concrete, drop the filler words, write standard Finnish with ääkköset.
+
+### Code changes nobody asked for
+
+**The problem.** An agent says a fix works without running it, guesses a method name, reformats 300 lines around a 2-line change and leaves a `.bak` next to a live nginx config.
+
+**The fix.** [`dude-code`](./skills/engineering/dude-code/SKILL.md) makes it verify before claiming, keep the diff to what the change needs, fix bugs test first and keep backups out of places a web server reads.
 
 ### Commit history nobody can read
 

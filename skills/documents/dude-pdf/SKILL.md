@@ -5,10 +5,7 @@ description: Make PDFs, documents and artifacts in Dude's brand (Digitoimisto Du
 
 # Dude PDF
 
-Dude's documents share one design system. Its public kit is at
-`https://docgen.dude.fi/brand/`: one stylesheet, the logo, icons, a sample
-document and the brand guide. This skill writes HTML against that kit and
-prints it to PDF with headless Chrome.
+Dude's documents share one design system. Its public kit is at `https://docgen.dude.fi/brand/`: one stylesheet, the logo, icons, a sample document and the brand guide. This skill writes HTML against that kit and prints it to PDF with headless Chrome.
 
 ## Steps
 
@@ -18,21 +15,15 @@ prints it to PDF with headless Chrome.
    bash <skill-dir>/scripts/fetch-kit.sh ./dude-doc
    ```
 
-   It downloads `dude-brand.css`, `template.html`, `BRAND.md`, the logo and
-   the icons into `./dude-doc`.
+   It downloads `dude-brand.css`, `template.html`, `BRAND.md`, the logo and the icons into `./dude-doc`.
 
-2. **Read `./dude-doc/BRAND.md` in full.** It holds the colours, type, page
-   types, components and the writing rules. Follow it over anything here.
+2. **Read `./dude-doc/BRAND.md` in full.** It holds the colours, type, page types, components and the writing rules. Follow it over anything here.
 
-3. **Write the document** as `./dude-doc/<name>.html`, starting from a copy of
-   `template.html`. Keep `<link rel="stylesheet" href="dude-brand.css">`.
-   - One `<section class="page ...">` is one A4 landscape page. A page never
-     grows: content that does not fit is cut off at the bottom.
+3. **Write the document** as `./dude-doc/<name>.html`, starting from a copy of `template.html`. Keep `<link rel="stylesheet" href="dude-brand.css">`.
+   - One `<section class="page ...">` is one A4 landscape page. A page never grows: content that does not fit is cut off at the bottom.
    - First page is the cover, the last is an `a-divider` closing page.
-   - Copy markup from `template.html`. Never invent class names: an unknown
-     class has no style.
-   - The logo is the inline SVG in the template's `wordmark` spans. Icons are
-     the SVGs in `icons/`, pasted inline.
+   - Copy markup from `template.html`. Never invent class names: an unknown class has no style.
+   - The logo is the inline SVG in the template's `wordmark` spans. Icons are the SVGs in `icons/`, pasted inline.
 
 4. **Render**:
 
@@ -48,8 +39,7 @@ prints it to PDF with headless Chrome.
    pdftoppm -r 50 -png ./dude-doc/<name>.pdf ./dude-doc/page
    ```
 
-   The page count must equal the number of sections. A page whose last lines
-   are missing is too full: split it into two pages. Never shrink the font.
+   The page count must equal the number of sections. A page whose last lines are missing is too full: split it into 2 pages. Never shrink the font.
 
 6. **Open the PDF** for the user (`open` on macOS, `xdg-open` on Linux).
 
@@ -60,5 +50,4 @@ The same kit styles anything visual. For an HTML artifact or page, link or inlin
 ## Rules
 
 - Never invent a fact, a number, a name or a quote.
-- Finnish documents follow the Finnish rules in `BRAND.md` and the
-  `dude-writing` skill.
+- Finnish documents follow the Finnish rules in `BRAND.md` and the `dude-writing` skill.
