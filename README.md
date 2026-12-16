@@ -8,7 +8,7 @@ Skills for AI agents used by Dude
 <img style="justify-content:center;text-align: center;width: 130px; height: auto;" width="190" alt="Dude" src="assets/dude-logo.svg" />
 </h1>
 
-![Version](https://img.shields.io/badge/version-1.1.2-7c5cfc.svg?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![skills.sh](https://img.shields.io/badge/skills.sh-000000?style=for-the-badge) ![License](https://img.shields.io/badge/license-MIT-339933.svg?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-1.2.0-7c5cfc.svg?style=for-the-badge) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![skills.sh](https://img.shields.io/badge/skills.sh-000000?style=for-the-badge) ![License](https://img.shields.io/badge/license-MIT-339933.svg?style=for-the-badge)
 
 </div>
 </center>
@@ -122,6 +122,26 @@ To update:
 ```bash
 claude plugin marketplace update dude
 ```
+
+### Obscura browser (optional)
+
+[Obscura](https://github.com/h4ckf0r0day/obscura) is a headless browser for AI agents. With it, Claude Code opens pages, clicks, fills forms, reads the console and takes screenshots without Chrome. It is a separate plugin, because it needs the `obscura` program on your machine:
+
+```bash
+brew install obscura
+claude plugin marketplace update dude
+claude plugin install obscura@dude
+```
+
+If you added Obscura earlier with `claude mcp add`, remove that first with `claude mcp remove obscura -s user`.
+
+Obscura blocks local sites (localhost, `.test`) by default. To allow them, add this to `~/.zshrc` and restart the terminal:
+
+```bash
+export OBSCURA_ALLOW_PRIVATE_NETWORK=1
+```
+
+Obscura is not Chromium, so check the final layout in a real browser.
 
 ### Any other agent, or editable files
 

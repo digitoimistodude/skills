@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "obscura": {
+      "command": "obscura",
+      "args": ["mcp"],
+      "env": {
+        "OBSCURA_ALLOW_PRIVATE_NETWORK": "${OBSCURA_ALLOW_PRIVATE_NETWORK:-0}"
+      }
+    }
+  }
+}

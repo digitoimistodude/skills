@@ -1,3 +1,7 @@
+### 1.2.0: 2026-12-16
+
+* Add obscura plugin for the Obscura browser, Ref: DEV-3358
+
 ### 1.1.2: 2026-12-15
 
 * Add branch, push and tag rules to dude-commits, Ref: DEV-3358

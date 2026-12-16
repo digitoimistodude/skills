@@ -9,10 +9,18 @@
     {
       "name": "dude-skills",
       "source": "./",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "description": "Dude-branded PDFs, Dude's writing rules, code craft and commit conventions.",
       "category": "productivity",
       "keywords": ["pdf", "brand", "writing", "finnish", "code", "commits"]
+    },
+    {
+      "name": "obscura",
+      "source": "./plugins/obscura",
+      "version": "1.0.0",
+      "description": "Connects Claude Code to Obscura, a headless browser for AI agents. Needs the obscura binary.",
+      "category": "development",
+      "keywords": ["browser", "headless", "mcp", "screenshot"]
     }
   ]
 }

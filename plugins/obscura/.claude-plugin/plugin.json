@@ -1,0 +1,13 @@
+{
+  "name": "obscura",
+  "version": "1.0.0",
+  "description": "Connects Claude Code to Obscura, a headless browser for AI agents. Needs the obscura binary: brew install obscura.",
+  "author": {
+    "name": "Digitoimisto Dude Oy",
+    "url": "https://www.dude.fi"
+  },
+  "homepage": "https://github.com/digitoimistodude/skills",
+  "repository": "https://github.com/digitoimistodude/skills",
+  "license": "MIT",
+  "keywords": ["browser", "headless", "mcp", "screenshot"]
+}
