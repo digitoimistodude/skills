@@ -135,7 +135,7 @@ claude plugin install obscura@dude
 
 If you added Obscura earlier with `claude mcp add`, remove that first with `claude mcp remove obscura -s user`.
 
-Obscura blocks local sites (localhost, `.test`) by default. To allow them, add this to `~/.zshrc` and restart the terminal:
+Obscura blocks local sites (localhost, `.test`) by default. To allow them, add this to `~/.bash_profile` (or `~/.zshrc`) and restart the terminal:
 
 ```bash
 export OBSCURA_ALLOW_PRIVATE_NETWORK=1
